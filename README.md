@@ -10,4 +10,4 @@ Abrí `index.html` para recorrer el mockup. Vilano Beauty abre la agenda alojada
 
 Al momento de esta prueba, AgendaPro muestra “Por el momento no aceptamos reservas en línea”. Hay que habilitar las reservas de Beauty en la cuenta para que el flujo quede operativo.
 
-Las fotografías y tipografías se cargan desde servicios externos, por lo que se necesita conexión a internet para verlas.
+Las fotos de sucursal están incluidas localmente (`vilano-beauty.jpeg`, `vilano-barber.jpeg` y la variante `vilano-barber-2x.jpg` para pantallas de alta densidad). Las fotos de portada y las tipografías se cargan desde internet.
